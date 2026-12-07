@@ -200,7 +200,7 @@ function home(){
   const t=totals(S),m=monthStats(S,thisMonth()),b=budgetFor(S,thisMonth());
   const top=Object.entries(m.byCat).sort((a,b)=>b[1]-a[1]).slice(0,4);
   const goal=sum(S.funds,f=>f.target);
-  return `<div class="who"><img src="assets/icons/moneymate.png" alt="MoneyMate" class="brand-icon"><div><h1>MoneyMate</h1><span class="mute">Your money at a glance</span></div></div>
+  return `<div class="who"><img src=""moneymate-icon-apple.png" href="moneymate-icon-apple.png"> alt="MoneyMate" class="brand-icon"><div><h1>MoneyMate</h1><span class="mute">Your money at a glance</span></div></div>
   <div class="card hero"><span>Current balance</span><div class="big">${rm(t.balance)}</div><span class="mute">Money you can spend, after savings</span></div>
   <div class="two"><div class="card mint"><span class="mute">Total income</span><b class="good">${rm(t.income)}</b></div><div class="card pink"><span class="mute">Total expenses</span><b class="bad">${rm(t.expense)}</b></div></div>
   <h2>${monthName(thisMonth())}</h2>
