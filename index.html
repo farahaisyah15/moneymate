@@ -47,6 +47,7 @@ h1{font-size:1.4rem;margin:0}h2{font-size:1rem;margin:8px 0 0}
 b.n{white-space:nowrap}
 .bar{height:8px;background:var(--soft);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
 .bar i.warn{background:var(--warn)}.bar i.bad{background:var(--bad)}
+.brand-icon {width: 42px;height: 42px; object-fit: contain; flex-shrink: 0;}
 button,input,select{font:inherit;color:inherit}
 button{cursor:pointer;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:8px 14px;min-height:40px;font-weight:600}
 button.primary{background:var(--accent);color:var(--on);border-color:var(--accent)}
@@ -199,7 +200,7 @@ function home(){
   const t=totals(S),m=monthStats(S,thisMonth()),b=budgetFor(S,thisMonth());
   const top=Object.entries(m.byCat).sort((a,b)=>b[1]-a[1]).slice(0,4);
   const goal=sum(S.funds,f=>f.target);
-  return`<div class="who">${mate}<div><h1>MoneyMate</h1><span class="mute">Your money at a glance</span></div></div>
+  return `<div class="who"><img src="assets/icons/moneymate.png" alt="MoneyMate" class="brand-icon"><div><h1>MoneyMate</h1><span class="mute">Your money at a glance</span></div></div>
   <div class="card hero"><span>Current balance</span><div class="big">${rm(t.balance)}</div><span class="mute">Money you can spend, after savings</span></div>
   <div class="two"><div class="card mint"><span class="mute">Total income</span><b class="good">${rm(t.income)}</b></div><div class="card pink"><span class="mute">Total expenses</span><b class="bad">${rm(t.expense)}</b></div></div>
   <h2>${monthName(thisMonth())}</h2>
